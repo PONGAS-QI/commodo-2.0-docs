@@ -6,6 +6,7 @@ O Commodo é uma plataforma de microaprendizagem gamificada para equipes do vare
 
 - [Requisitos gerais](02-elicitacao-de-requisitos/REQUISITOS-GERAIS.md) apresenta as capacidades atuais da plataforma.
 - [Mapa de propostas](MAPA-DE-REQUISITOS.md) reúne as iniciativas em análise.
+- [Workflows do Claude](WORKFLOWS-CLAUDE.md) apresenta os comandos de desenvolvimento e publicação.
 
 ## Fluxo de funcionalidades
 
