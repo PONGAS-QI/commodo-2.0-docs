@@ -49,10 +49,12 @@ export default defineConfig({
       { text: 'Fluxo', link: '/' },
       { text: 'Requisitos gerais', link: '/02-elicitacao-de-requisitos/REQUISITOS-GERAIS' },
       { text: 'Mapa de propostas', link: '/MAPA-DE-REQUISITOS' },
+      { text: 'Workflows', link: '/WORKFLOWS-CLAUDE' },
     ],
     sidebar: [
       { text: 'Início', link: '/' },
       { text: 'Mapa de propostas', link: '/MAPA-DE-REQUISITOS' },
+      { text: 'Workflows do Claude', link: '/WORKFLOWS-CLAUDE' },
       ...stageSidebar(),
     ],
     search: {
